@@ -1,0 +1,6 @@
+sheet_row,sheet_ocr_batch,htr_batch_id,text_title,catalog_id_in_sheet,location_in_source,file_stem,pages,first_task_id,last_task_id,notes
+3,OCR_batch0,Dzogchen-1,thugs kyi sgo lcags- The Padlock of the Awakened Mind,W22704,ff.164v-168v (pp.328-336),W22704-v78_img332-340,9,W22704-v78_img332,W22704-v78_img340,
+4,OCR_batch0,Dzogchen-1,thugs kyi sgo lcags- The Padlock of the Awakened Mind,W23702,ff.182v-188r(pp.364-375),W23702-v78_img366-377,12,W23702-v78_img366,W23702-v78_img377,
+5,OCR_batch0,Dzogchen-1,thugs kyi sgo lcags- The Padlock of the Awakened Mind,W1KG13126,ff.159r-164r,W1KG13126-v78_img321-331,11,W1KG13126-v78_img321,W1KG13126-v78_img331,
+7,OCR_batch0,Dzogchen-1,thugs kyi sgo lcags- The Padlock of the Awakened Mind,W25983,10 ff. (pp. 969-988),W25983-v80_img971-990,20,W25983-v80_img971,W25983-v80_img990,
+8,OCR_batch0,Dzogchen-1,thugs kyi sgo lcags- The Padlock of the Awakened Mind,W3PD888,7 ff.,W3PD888-v8_img443-456,14,W3PD888-v8_img443,W3PD888-v8_img456,

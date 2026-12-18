@@ -1,0 +1,7 @@
+# Page images, source files and text stay out of git: they are on S3, in the
+# HTR database and in Marieke's Google Drive (see README.md).
+*/pdf/
+*/txt/
+*/pages/
+*/images/
+*/tasks.csv
