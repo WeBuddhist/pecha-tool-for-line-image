@@ -1,0 +1,17 @@
+sheet_row,sheet_ocr_batch,htr_batch_id,text_title,catalog_id_in_sheet,location_in_source,file_stem,pages,first_task_id,last_task_id,notes
+13,OCR_batch1,Dzogchen-2,u Sh+NI Sha sngags kyi man ngag gi bsgrub thabs zhes bya,W22704,ff.145v-150r (pp.290-299),W22704-v84_img294-303,10,W22704-v84_img294,W22704-v84_img303,
+14,OCR_batch1,Dzogchen-2,u Sh+NI Sha sngags kyi man ngag gi bsgrub thabs zhes bya,W23702,ff.194r-199v(pp.387-398),W23702-v84_img390-400,11,W23702-v84_img390,W23702-v84_img400,
+15,OCR_batch1,Dzogchen-2,u Sh+NI Sha sngags kyi man ngag gi bsgrub thabs zhes bya,W1KG13126,ff.149r-153r,W1KG13126-v84_img301-309,9,W1KG13126-v84_img301,W1KG13126-v84_img309,
+17,OCR_batch1,Dzogchen-2,sher snying 'grel pa sngags su 'grel pa - Commentary on the Secret Mantra Explanation of the Heart Sūtra,W22704,ff.99v-104r (pp.198-207),W2KG5015-v212_img200-209,10,W2KG5015-v212_img200,W2KG5015-v212_img209,
+18,OCR_batch1,Dzogchen-2,sher snying 'grel pa sngags su 'grel pa - Commentary on the Secret Mantra Explanation of the Heart Sūtra,W23702,ff.134v-140v(pp.270-282),W23702-v212_img272-284,13,W23702-v212_img272,W23702-v212_img284,
+20,OCR_batch1,Dzogchen-2,sher snying 'grel pa sngags su 'grel pa - Commentary on the Secret Mantra Explanation of the Heart Sūtra,W1KG13126,ff.103v-108v,W1KG13126-v212_img210-220,11,W1KG13126-v212_img210,W1KG13126-v212_img220,
+21,OCR_batch1,Dzogchen-2,sher snying 'grel pa sngags su 'grel pa - Commentary on the Secret Mantra Explanation of the Heart Sūtra,W23703,ff. 205v-209r,W23703-v204_img412-420,9,W23703-v204_img412,W23703-v204_img420,
+23,OCR_batch1,Dzogchen-2,sher snying 'grel pa sngags su 'grel pa - Commentary on the Secret Mantra Explanation of the Heart Sūtra,W19229,8 ff. (pp. 5-20),W19229-v22_img7-22,16,W19229-v22_img7,W19229-v22_img22,
+24,OCR_batch1,Dzogchen-2,sher snying 'grel pa sngags su 'grel pa - Commentary on the Secret Mantra Explanation of the Heart Sūtra,W25983,8 ff. (pp. 25-40),W25983-v48_img27-42,16,W25983-v48_img27,W25983-v48_img42,
+25,OCR_batch1,Dzogchen-2,khor ba rtsad nas gcod pa gtan tshigs 'khor lo'i man ngag,W22704,ff.1r-3v (pp.1-6),W2KG5015-v87_img4-8,5,W2KG5015-v87_img4,W2KG5015-v87_img8,
+26,OCR_batch1,Dzogchen-2,khor ba rtsad nas gcod pa gtan tshigs 'khor lo'i man ngag,W23702,ff.1r-3v(pp.1-6),W23702-v87_img4-8,5,W23702-v87_img4,W23702-v87_img8,
+27,OCR_batch1,Dzogchen-2,khor ba rtsad nas gcod pa gtan tshigs 'khor lo'i man ngag,W1KG13126,ff.1r-3r,W1KG13126-v87_img6-9,4,W1KG13126-v87_img6,W1KG13126-v87_img9,
+29,OCR_batch1,Dzogchen-2,khor ba rtsad nas gcod pa gtan tshigs 'khor lo'i man ngag,W21519,"VOL. 2, KA, p. 67-68",W21519-v2_img77-78,2,W21519-v2_img77,W21519-v2_img78,
+36,OCR_batch1,Dzogchen-2,khor ba rtsad nas gcod pa bdud rtsi dri med kyi man ngag,W23702,ff.3v-5r(pp.6-9),W23702-v87_img8-11,4,W23702-v87_img8,W23702-v87_img11,"W23702-v87_img8 is also the last page of W23702-v87_img4-8; it has one task, listed there"
+37,OCR_batch1,Dzogchen-2,khor ba rtsad nas gcod pa bdud rtsi dri med kyi man ngag,W1KG13126,ff.3r-4r,W1KG13126-v87_img9-11,3,W1KG13126-v87_img9,W1KG13126-v87_img11,"W1KG13126-v87_img9 is also the last page of W1KG13126-v87_img6-9; it has one task, listed there"
+38,OCR_batch1,Dzogchen-2,khor ba rtsad nas gcod pa bdud rtsi dri med kyi man ngag,W21519,"VOL. 2, KA, p. 68-70",W21519-v2_img78-80,3,W21519-v2_img78,W21519-v2_img80,"W21519-v2_img78 is also the last page of W21519-v2_img77-78; it has one task, listed there"
