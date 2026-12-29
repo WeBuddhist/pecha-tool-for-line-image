@@ -7,6 +7,16 @@ import { Prisma } from "@prisma/client";
 
 const ASSIGN_TASKS = 10;
 const MAX_HISTORY = 10;
+
+// Full pages are read one after the other, so show them in page order
+// ("..._img9" before "..._img10"). Line tasks keep the order they came in.
+const sortPages = (tasks) =>
+  tasks.every((task) => task.format === "page")
+    ? [...tasks].sort((a, b) =>
+        a.id.localeCompare(b.id, "en", { numeric: true })
+      )
+    : tasks;
+
 /**
  * Retrieves user details by email from the database.
  *
@@ -110,7 +120,7 @@ export const getTasksOrAssignMore = async (groupId, userId, role) => {
       tasks = await assignUnassignedTasks(groupId, state, taskField, userId);
     }
 
-    return tasks;
+    return sortPages(tasks);
   } catch (error) {
     console.error(
       `Failed to retrieve or assign tasks for role ${role}: ${error.message}`
@@ -193,6 +203,9 @@ export const assignUnassignedTasks = async (
         AND t.state = ${state}::"State"
         AND t.${Prisma.raw(taskField)} IS NULL
         AND t.batch_id = (SELECT batch_id FROM ordered_batches)
+      ORDER BY
+        CASE WHEN t.format = 'page' THEN REGEXP_REPLACE(t.id, '[0-9]+$', '') END,
+        CASE WHEN t.format = 'page' THEN CAST(SUBSTRING(t.id FROM '[0-9]+$') AS NUMERIC) END
       LIMIT ${ASSIGN_TASKS}
     `
   );
