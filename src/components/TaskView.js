@@ -8,6 +8,7 @@ import Sidebar from "@/components/Sidebar";
 import toast from "react-hot-toast";
 import AppContext from "./AppContext";
 import DisplayImage from "@/components/DisplayImage";
+import PageImageViewer from "@/components/PageImageViewer";
 import TipTap from "@/components/TipTap";
 import { useEditor } from "@tiptap/react";
 import { Color } from "@tiptap/extension-color";
@@ -32,6 +33,7 @@ const TaskView = ({ tasks, userDetail, language, userHistory }) => {
   const [output, setOutput] = useState(transcript);
   const { id: userId, group_id: groupId, role } = userDetail;
   const currentTimeRef = useRef(null);
+  const isPage = taskList?.[0]?.format === "page";
 
   function getLastTaskIndex() {
     return taskList.length != 0 ? taskList?.length - 1 : 0;
@@ -157,14 +159,18 @@ const TaskView = ({ tasks, userDetail, language, userHistory }) => {
         transcript={transcript}
       >
         {/* Page content here */}
-        <div className="w-full flex flex-col justify-center items-center">
+        <div
+          className={`w-full flex flex-col items-center ${
+            isPage ? "lg:h-screen" : "justify-center"
+          }`}
+        >
           {isLoading ? (
             <h1 className="font-bold text-md md:text-3xl">loading...</h1>
           ) : taskList?.length ? (
             <>
               {(role === "REVIEWER" || role === "FINAL_REVIEWER") && (
-                <div>
-                  <p className="mt-4 md:mt-10 text-black">
+                <div className={isPage ? "flex gap-8 mt-2" : ""}>
+                  <p className={isPage ? "text-black" : "mt-4 md:mt-10 text-black"}>
                     <strong>{lang.transcriber} : </strong>
                     <span>
                       {taskList[0]?.transcriber
@@ -173,7 +179,7 @@ const TaskView = ({ tasks, userDetail, language, userHistory }) => {
                     </span>
                   </p>
                   {role === "FINAL_REVIEWER" && (
-                    <p className="mt-2 text-black">
+                    <p className={isPage ? "text-black" : "mt-2 text-black"}>
                       <strong>{lang.reviewer} : </strong>
                       <span>
                         {taskList[0]?.reviewer
@@ -184,9 +190,23 @@ const TaskView = ({ tasks, userDetail, language, userHistory }) => {
                   )}
                 </div>
               )}
-              <div className="w-[90%] my-5 md:my-10">
-                <div className="flex flex-col gap-10 border rounded-md shadow-sm shadow-gray-400 items-center p-4">
-                  <DisplayImage task={taskList[0]} />
+              <div
+                className={
+                  isPage
+                    ? "w-full flex-1 min-h-0 p-3"
+                    : "w-[90%] my-5 md:my-10"
+                }
+              >
+                <div
+                  className={`flex flex-col border rounded-md shadow-sm shadow-gray-400 items-center ${
+                    isPage ? "h-full gap-3 p-3 overflow-y-auto" : "gap-10 p-4"
+                  }`}
+                >
+                  {isPage ? (
+                    <PageImageViewer task={taskList[0]} />
+                  ) : (
+                    <DisplayImage task={taskList[0]} />
+                  )}
                   <TipTap
                     transcript={transcript}
                     editor={editor}

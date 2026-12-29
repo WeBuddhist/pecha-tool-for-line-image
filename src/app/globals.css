@@ -19,6 +19,12 @@
   src: url("/font/Jomolhari-Regular.ttf");
 }
 
+/* Used by the text box of full page tasks */
+@font-face {
+  font-family: "JomolhariPage";
+  src: url("/font/Jomolhari-Regular.ttf");
+}
+
 body {
   font-family: "Lato", "Trebuchet MS", Roboto, Helvetica, Arial, sans-serif;
 }
